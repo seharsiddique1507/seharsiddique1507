@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="154" viewBox="0 0 1200 154" role="img" aria-label="Four profile highlight cards showing two projects, fifteen listed technologies and tools, BS IT, and University of Punjab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a35"/>
+      <stop offset="52%" stop-color="#20204a"/>
+      <stop offset="100%" stop-color="#103b46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="52%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<rect x="2" y="2" width="1196" height="148" rx="22" fill="url(#bg)" opacity=".18"/>
+    <g transform="translate(12,12)">
+      <rect width="282" height="126" rx="18" fill="#151d3a" stroke="#6474c8" stroke-opacity=".55"/>
+      <rect width="282" height="4" rx="2" fill="url(#accent)"/>
+      <text x="20" y="34" fill="#9fb1e8" font-size="12" font-weight="700" letter-spacing="1.3">PROJECTS</text>
+      <text x="20" y="80" fill="#ffffff" font-size="30" font-weight="750">02</text>
+      <text x="20" y="105" fill="#b8c4df" font-size="13">Projects listed</text>
+    </g>
+    <g transform="translate(309,12)">
+      <rect width="282" height="126" rx="18" fill="#151d3a" stroke="#6474c8" stroke-opacity=".55"/>
+      <rect width="282" height="4" rx="2" fill="url(#accent)"/>
+      <text x="20" y="34" fill="#9fb1e8" font-size="12" font-weight="700" letter-spacing="1.3">TECH &amp; TOOLS</text>
+      <text x="20" y="80" fill="#ffffff" font-size="30" font-weight="750">18</text>
+      <text x="20" y="105" fill="#b8c4df" font-size="13">Technologies &amp; tools</text>
+    </g>
+    <g transform="translate(606,12)">
+      <rect width="282" height="126" rx="18" fill="#151d3a" stroke="#6474c8" stroke-opacity=".55"/>
+      <rect width="282" height="4" rx="2" fill="url(#accent)"/>
+      <text x="20" y="34" fill="#9fb1e8" font-size="12" font-weight="700" letter-spacing="1.3">EDUCATION</text>
+      <text x="20" y="80" fill="#ffffff" font-size="30" font-weight="750">BS IT</text>
+      <text x="20" y="105" fill="#b8c4df" font-size="13">Degree</text>
+    </g>
+    <g transform="translate(903,12)">
+      <rect width="282" height="126" rx="18" fill="#151d3a" stroke="#6474c8" stroke-opacity=".55"/>
+      <rect width="282" height="4" rx="2" fill="url(#accent)"/>
+      <text x="20" y="34" fill="#9fb1e8" font-size="12" font-weight="700" letter-spacing="1.3">INSTITUTION</text>
+      <text x="20" y="80" fill="#ffffff" font-size="30" font-weight="750">Punjab</text>
+      <text x="20" y="105" fill="#b8c4df" font-size="13">University of Punjab</text>
+    </g>
+</svg>

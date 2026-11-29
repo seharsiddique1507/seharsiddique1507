@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Animated banner for Sehar Siddique, Software Engineer, with technology chips">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a35"/>
+      <stop offset="52%" stop-color="#20204a"/>
+      <stop offset="100%" stop-color="#103b46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="52%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="204" rx="24" fill="url(#bg)" stroke="#6474c8" stroke-opacity=".5"/>
+  <circle cx="1080" cy="52" r="95" fill="#6d5ce7" opacity=".12"><animate attributeName="r" values="88;104;88" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="1120" cy="172" r="66" fill="#2dd4bf" opacity=".10"><animate attributeName="cy" values="172;154;172" dur="6s" repeatCount="indefinite"/></circle>
+  <path d="M35 130 C220 35 320 230 500 125 S820 45 1000 130" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".45" stroke-dasharray="8 12">
+    <animate attributeName="stroke-dashoffset" from="0" to="-80" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <text x="54" y="76" fill="#ffffff" font-size="38" font-weight="750" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Sehar Siddique</text>
+  <text x="56" y="112" fill="#c9d5ff" font-size="20" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Software Engineer</text>
+  <text x="56" y="139" fill="#aab8d9" font-size="14" font-family="system-ui, -apple-system, Segoe UI, sans-serif">Web development • thoughtful design • practical problem-solving</text>
+  <rect x="54" y="158" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#8b9cf7" stroke-opacity=".55"/><text x="120" y="180" text-anchor="middle" fill="#e8edff" font-size="15" font-weight="600">C#</text>
+<rect x="205" y="158" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#8b9cf7" stroke-opacity=".55"/><text x="271" y="180" text-anchor="middle" fill="#e8edff" font-size="15" font-weight="600">Python</text>
+<rect x="356" y="158" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#8b9cf7" stroke-opacity=".55"/><text x="422" y="180" text-anchor="middle" fill="#e8edff" font-size="15" font-weight="600">Django</text>
+<rect x="507" y="158" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#8b9cf7" stroke-opacity=".55"/><text x="573" y="180" text-anchor="middle" fill="#e8edff" font-size="15" font-weight="600">React</text>
+<rect x="658" y="158" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#8b9cf7" stroke-opacity=".55"/><text x="724" y="180" text-anchor="middle" fill="#e8edff" font-size="15" font-weight="600">JavaScript</text>
+<rect x="809" y="158" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#8b9cf7" stroke-opacity=".55"/><text x="875" y="180" text-anchor="middle" fill="#e8edff" font-size="15" font-weight="600">HTML5</text>
+<rect x="960" y="158" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#8b9cf7" stroke-opacity=".55"/><text x="1026" y="180" text-anchor="middle" fill="#e8edff" font-size="15" font-weight="600">CSS3</text>
+
+
+</svg>
