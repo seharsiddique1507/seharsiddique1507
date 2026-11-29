@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sehar Siddique — Software Engineer" width="100%">
+<img src="banner.svg" alt="Sehar Siddique — Software Engineer" width="100%">
 
 ### Software Engineer
 
@@ -12,19 +12,19 @@ Web developer building fast, responsive, and user-friendly websites and web appl
 
 </div>
 
-<img src="assets/divider.svg" alt="Animated gradient divider" width="100%">
+<img src="divider.svg" alt="Animated gradient divider" width="100%">
 
 <div align="center">
-  <img src="assets/highlights.svg" alt="Profile highlights: two projects, eighteen listed technologies and tools, BS IT, University of Punjab" width="100%">
+  <img src="highlights.svg" alt="Profile highlights: two projects, eighteen listed technologies and tools, BS IT, University of Punjab" width="100%">
 </div>
 
-<img src="assets/section-about.svg" alt="About Me section" width="100%">
+<img src="section-about.svg" alt="About Me section" width="100%">
 
 Hi, I'm a web developer passionate about turning ideas into fast, reliable, and intuitive digital experiences. With a strong foundation in modern web technologies, I enjoy solving real-world problems through clean code and thoughtful design.
 
-<img src="assets/divider.svg" alt="Animated gradient divider" width="100%">
+<img src="divider.svg" alt="Animated gradient divider" width="100%">
 
-<img src="assets/section-projects.svg" alt="What I've Worked On section" width="100%">
+<img src="section-projects.svg" alt="What I've Worked On section" width="100%">
 
 ### Food Delivery Application
 A food delivery application.
@@ -32,9 +32,9 @@ A food delivery application.
 ### E-commerce Website
 An e-commerce website.
 
-<img src="assets/divider.svg" alt="Animated gradient divider" width="100%">
+<img src="divider.svg" alt="Animated gradient divider" width="100%">
 
-<img src="assets/section-stack.svg" alt="Tech Stack section" width="100%">
+<img src="section-stack.svg" alt="Tech Stack section" width="100%">
 
 **Languages**
 
@@ -69,25 +69,25 @@ An e-commerce website.
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-<img src="assets/divider.svg" alt="Animated gradient divider" width="100%">
+<img src="divider.svg" alt="Animated gradient divider" width="100%">
 
-<img src="assets/section-education.svg" alt="Education section" width="100%">
+<img src="section-education.svg" alt="Education section" width="100%">
 
 **BS Information Technology (BS IT)**  
 University of Punjab
 
-<img src="assets/divider.svg" alt="Animated gradient divider" width="100%">
+<img src="divider.svg" alt="Animated gradient divider" width="100%">
 
-<img src="assets/section-stats.svg" alt="GitHub Stats section" width="100%">
+<img src="section-stats.svg" alt="GitHub Stats section" width="100%">
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=seharsiddique1507&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile statistics">
   <img height="165" src="https://streak-stats.demolab.com?user=seharsiddique1507&theme=tokyonight&hide_border=true" alt="GitHub contribution streak statistics">
 </div>
 
-<img src="assets/divider.svg" alt="Animated gradient divider" width="100%">
+<img src="divider.svg" alt="Animated gradient divider" width="100%">
 
-<img src="assets/section-connect.svg" alt="Let's Connect section" width="100%">
+<img src="section-connect.svg" alt="Let's Connect section" width="100%">
 
 <div align="center">
 
