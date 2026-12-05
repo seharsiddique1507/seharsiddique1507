@@ -83,8 +83,16 @@ University of Punjab
 <img src="assets/section-stats.svg" alt="GitHub Stats section" width="100%">
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=seharsiddique1507&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile statistics">
-  <img height="165" src="https://streak-stats.demolab.com?user=seharsiddique1507&theme=tokyonight&hide_border=true" alt="GitHub contribution streak statistics">
+ <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=seharsiddique1507&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="165"
+    src="https://streak-stats.demolab.com?user=seharsiddique1507&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </div>
 
 <img src="assets/divider.svg" alt="Animated gradient divider" width="100%">
